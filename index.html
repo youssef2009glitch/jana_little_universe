@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#28102f">
+<title>Jana's Little Universe ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap');
+:root{--pink:#ffc3e2;--rose:#ff72b7;--lilac:#d8b8ff;--ink:#fff4fb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#180d27;color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+#stars{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main{position:relative;z-index:1}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:44px 20px;background:linear-gradient(180deg,rgba(22,8,35,.24),rgba(24,9,36,.88)),url('assets/fairytale-night.png') center/cover}
+.hero-inner{max-width:720px}
+.kicker{font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:#ffe0f1}
+h1{font:clamp(4.5rem,16vw,9rem)/.95 'Great Vibes',cursive;color:#ffd5eb;text-shadow:0 0 22px #ff66b7,0 0 55px #d45cff;margin:24px 0 8px}
+.tagline{font:clamp(1rem,3.5vw,1.35rem) 'Playfair Display',serif;color:#ffe8f5}
+.big-heart{font-size:clamp(6rem,23vw,11rem);line-height:1.15;color:#ff6eae;filter:drop-shadow(0 0 14px #ff59b1);animation:pulse 1.7s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+.intro{max-width:460px;margin:8px auto 26px;color:#f8d9ed;line-height:1.8}
+.btn{border:1px solid #ffd5eb;border-radius:999px;padding:14px 24px;background:linear-gradient(120deg,#f05aa7,#9860d7);color:white;font-size:1rem;box-shadow:0 0 25px #d64caa66;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 32px #ff82ca99}
+.section{padding:76px 18px;max-width:1000px;margin:auto;text-align:center}
+.section h2{font:clamp(2.8rem,9vw,4.4rem) 'Great Vibes',cursive;color:var(--pink);margin:0 0 12px}
+.section-lead{color:#f3d8ec;line-height:1.8;max-width:600px;margin:0 auto 30px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;align-items:stretch}
+.photo{margin:0;padding:9px;background:linear-gradient(145deg,#fff0f8,#e8c8ff);border-radius:18px;box-shadow:0 12px 35px #0005;transform:rotate(var(--tilt,0deg));transition:transform .25s}
+.photo:nth-child(odd){--tilt:-1deg}.photo:nth-child(even){--tilt:1deg}
+.photo:hover{transform:rotate(0) translateY(-5px)}
+.photo img{display:block;width:100%;height:300px;object-fit:contain;background:#24142e;border-radius:11px}
+.photo figcaption{font:1.65rem 'Great Vibes',cursive;color:#71375e;padding:8px 2px 2px}
+.letter-wrap{max-width:680px;margin:0 auto;background:linear-gradient(145deg,#ffffff18,#ffffff08);border:1px solid #ffc4e455;border-radius:24px;padding:24px;box-shadow:0 0 35px #d85bb522}
+.envelope{font-size:4rem;filter:drop-shadow(0 0 14px #ff80c4);margin:8px}
+.letter{display:none;font:1.18rem/2 'Playfair Display',serif;color:#fff0f8;white-space:pre-line;margin:20px auto 0;max-width:560px}
+.signature{font:2.8rem 'Great Vibes',cursive;color:#ffc1e2;margin-top:22px}
+.final{display:none;padding:35px 10px 0;animation:fade .9s ease}
+.final h3{font:clamp(3.3rem,10vw,5.5rem) 'Great Vibes',cursive;color:#ffd0e9;margin:0;text-shadow:0 0 20px #ff70bd}
+.final p{line-height:1.9;color:#ffe8f4}
+@keyframes fade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+footer{text-align:center;padding:28px 15px 45px;color:#e9c7e2;letter-spacing:.16em;font-size:.7rem}
+.petal{position:fixed;z-index:2;pointer-events:none;bottom:-35px;animation:rise linear forwards;text-shadow:0 0 12px #ff8acb}
+@keyframes rise{to{transform:translateY(-115vh) rotate(80deg);opacity:0}}
+@media(max-width:520px){.section{padding:58px 15px}.photo img{height:270px}.letter-wrap{padding:20px 15px}}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas>
+<main>
+<section class="hero">
+ <div class="hero-inner">
+  <div class="kicker">a little universe made just for you</div>
+  <h1>Jana</h1>
+  <div class="tagline">My Princess · My Favorite Person</div>
+  <div class="big-heart">♥</div>
+  <p class="intro">In a universe full of stars, somehow my favorite one is you. ♡</p>
+  <button class="btn" onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">Enter our little fairytale ✧</button>
+ </div>
+</section>
+
+<section class="section" id="memories">
+ <h2>A Gallery of You</h2>
+ <p class="section-lead">A few little moments, saved just because they're yours. Every picture below is one of your original photos.</p>
+ <div class="gallery">
+  <figure class="photo"><img src="assets/jana-01.jpg" alt="Jana"><figcaption>Your playful side ♡</figcaption></figure>
+  <figure class="photo"><img src="assets/jana-02.webp" alt="Jana"><figcaption>My shining star ✨</figcaption></figure>
+  <figure class="photo"><img src="assets/jana-03.jpg" alt="Jana"><figcaption>Beautiful as always ♡</figcaption></figure>
+  <figure class="photo"><img src="assets/jana-04.jpg" alt="Jana"><figcaption>That lovely smile</figcaption></figure>
+  <figure class="photo"><img src="assets/jana-05.jpg" alt="Jana"><figcaption>A moment to keep ♡</figcaption></figure>
+ </div>
+</section>
+
+<section class="section" id="letter-section">
+ <h2>A Letter for You</h2>
+ <p class="section-lead">There's something I wanted you to read...</p>
+ <div class="letter-wrap">
+  <div class="envelope">💌</div>
+  <button class="btn" id="open" onclick="openLetter()">Open your letter ♡</button>
+  <div class="letter" id="letter"></div>
+  <div class="signature" id="signature" style="display:none">Forever yours ♡</div>
+  <div class="final" id="final">
+   <h3>Forever My Princess</h3>
+   <p>If I had a thousand lifetimes, I'd still hope to find you in every one.<br>You are my favorite hello, my sweetest story, and a wish I get to keep. ♡<br><strong>I love you, Jana.</strong></p>
+   <div style="font-size:2rem">♡ ✧ ♥ ✧ ♡</div>
+  </div>
+ </div>
+</section>
+<footer>MADE WITH LOVE · JUST FOR JANA ♡</footer>
+</main>
+<script>
+const canvas=document.getElementById('stars'),ctx=canvas.getContext('2d');
+let stars=[];
+function resize(){canvas.width=innerWidth*devicePixelRatio;canvas.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);stars=Array.from({length:Math.min(150,Math.floor(innerWidth/5))},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.5+.3,p:Math.random()*6.28,s:Math.random()*.025+.006}));}
+function draw(){ctx.clearRect(0,0,innerWidth,innerHeight);for(const s of stars){s.p+=s.s;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle=`rgba(255,225,246,${.25+.65*Math.abs(Math.sin(s.p))})`;ctx.shadowBlur=9;ctx.shadowColor='#ff9bd3';ctx.fill();}requestAnimationFrame(draw)}
+addEventListener('resize',resize);resize();draw();
+function petal(){const el=document.createElement('span');el.className='petal';el.textContent=['♡','♥','✧','✿'][Math.floor(Math.random()*4)];el.style.left=Math.random()*100+'vw';el.style.fontSize=(14+Math.random()*20)+'px';el.style.color=['#ffb2d8','#e8c2ff','#fff0f8'][Math.floor(Math.random()*3)];el.style.animationDuration=(7+Math.random()*6)+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),14000)}
+setInterval(petal,650);
+const note=`My dearest Jana,
+
+I wish you could see yourself through my eyes, even for a moment. You would understand how wonderfully special you are.
+
+You make ordinary days feel softer and brighter. The little moments, the silly laughs, and the memories we make mean more to me than I can ever fit into a message.
+
+I don't need a perfect fairytale. I just want a thousand ordinary days with you, filled with kindness, laughter, and love.
+
+Thank you for being exactly who you are. You are my favorite person, my sweetest thought, and my forever princess.
+
+If love had a name, it would be yours. ♡`;
+let started=false;
+function openLetter(){
+ if(started)return;started=true;
+ document.getElementById('open').style.display='none';
+ const box=document.getElementById('letter');box.style.display='block';
+ let i=0;function type(){if(i<note.length){box.textContent+=note[i++];setTimeout(type,note[i-1]==='\n'?220:28)}else{document.getElementById('signature').style.display='block';document.getElementById('final').style.display='block';burst()}}
+ type();document.getElementById('letter-section').scrollIntoView({behavior:'smooth'});
+}
+function burst(){for(let i=0;i<35;i++)setTimeout(petal,i*65)}
+</script>
+</body>
+</html>
