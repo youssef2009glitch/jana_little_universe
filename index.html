@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170b25">
+<title>Forever My Princess — Jana ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--night:#170b25;--plum:#2a1238;--pink:#f4c9f3;--rose:#f6a9cf;--ink:#54254c;--white:#fff7ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--white);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 15% 10%,#45204e 0,transparent 36%),radial-gradient(ellipse at 85% 35%,#31143d 0,transparent 38%),linear-gradient(155deg,#100719,#21102f 55%,#13091e);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(1.5px 1.5px at 10% 20%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 70% 12%,#fff 50%,transparent 60%),radial-gradient(2px 2px at 88% 66%,#ffd7f5 50%,transparent 60%),radial-gradient(1px 1px at 32% 78%,#fff 50%,transparent 60%),radial-gradient(1.5px 1.5px at 55% 44%,#fff 50%,transparent 60%);background-size:260px 260px;z-index:-1}
+.wrap{width:min(100% - 30px,900px);margin:auto}
+.hero{min-height:78vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:70px 12px 45px;position:relative}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;font-size:11px;color:#e8bce9}
+h1{font-family:'Great Vibes',cursive;font-size:clamp(58px,13vw,112px);font-weight:400;line-height:1.05;margin:18px 0 12px;color:#ffe4fa;text-shadow:0 0 24px #ed9bdc77}
+.hero p{max-width:560px;margin:0 auto;color:#e8d8ed;font-size:clamp(15px,3.5vw,18px);line-height:1.8}
+.heart{font-size:30px;color:#ffb9df;display:inline-block;animation:pulse 1.8s infinite}
+@keyframes pulse{50%{transform:scale(1.18);text-shadow:0 0 20px #ff8fd0}}
+.scroll{display:inline-block;margin-top:32px;color:#f7c9e9;text-decoration:none;border:1px solid #efb8e566;border-radius:30px;padding:12px 22px;font-size:13px;letter-spacing:1px}
+.section-title{text-align:center;margin:24px 0 28px}
+.section-title h2{font:clamp(38px,8vw,58px) 'Great Vibes',cursive;color:#ffe0f5;margin:0}
+.section-title p{font-size:13px;color:#d9c4e1;letter-spacing:1px;margin:8px 0}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;padding-bottom:45px}
+.photo-card{background:linear-gradient(145deg,#fff0ff,#e9c5f3);padding:11px 11px 18px;border-radius:22px;box-shadow:0 15px 45px #08030c66;transform:rotate(var(--tilt,0deg));transition:transform .25s,box-shadow .25s;overflow:hidden}
+.photo-card:nth-child(3n+1){--tilt:-1deg}.photo-card:nth-child(3n+2){--tilt:1deg}
+.photo-card:hover{transform:translateY(-5px) rotate(0);box-shadow:0 20px 50px #08030c88}
+.photo-card img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;background:#28152f;border-radius:13px}
+.caption{font:clamp(24px,5vw,34px) 'Great Vibes',cursive;color:#713b69;text-align:center;padding:13px 3px 0}
+.note{margin:8px auto 70px;max-width:690px;text-align:center;padding:30px 24px;border:1px solid #f3c7ed55;border-radius:26px;background:linear-gradient(145deg,#ffffff12,#ffffff06);box-shadow:0 15px 50px #08030c44}
+.note .small{font-size:11px;letter-spacing:3px;color:#e7b9e3;text-transform:uppercase}
+.note h2{font:clamp(39px,8vw,58px) 'Great Vibes',cursive;color:#ffe0f5;margin:10px 0}
+.note p{line-height:1.9;color:#eaddec;font-size:15px;margin:10px auto;max-width:560px}
+button{border:0;background:linear-gradient(120deg,#f7c4e9,#e9a8d8);color:#51234b;border-radius:30px;padding:14px 24px;font:600 14px 'DM Sans',sans-serif;cursor:pointer;box-shadow:0 8px 25px #e89bd744;margin-top:16px}
+button:active{transform:scale(.98)}
+.hidden-message{display:none;margin:22px auto 0;padding:18px;border-radius:18px;background:#ffffff12;color:#fff0fc;line-height:1.9;max-width:520px}
+footer{text-align:center;padding:0 15px 35px;color:#cdb5d5;font-size:12px}
+footer span{color:#ffb5df}
+.float{position:fixed;bottom:-30px;color:#f5bce9;opacity:0;pointer-events:none;animation:rise 8s linear infinite;z-index:0}
+@keyframes rise{0%{transform:translateY(0) rotate(0);opacity:0}15%{opacity:.6}85%{opacity:.4}100%{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:600px){.gallery{grid-template-columns:1fr;gap:20px;padding:0 5px 38px}.photo-card{width:min(100%,470px);margin:auto}.hero{min-height:72vh}.note{padding:26px 18px;margin-bottom:55px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <div class="eyebrow">A little universe made just for Jana</div>
+      <div class="heart">♡</div>
+      <h1>Forever My Princess</h1>
+      <p>In a universe full of stars, you will always be my favorite one. This little place is just for you, Jana — a collection of moments, smiles, and all the little things that make you special.</p>
+      <a class="scroll" href="#memories">EXPLORE OUR LITTLE UNIVERSE ↓</a>
+    </div>
+  </header>
+
+  <main id="memories">
+    <div class="section-title">
+      <h2>My favorite memories</h2>
+      <p>EVERY PICTURE IS ONE OF YOUR ORIGINAL PHOTOS ♡</p>
+    </div>
+
+    <section class="gallery" aria-label="Jana's photo gallery">
+      <article class="photo-card">
+        <img src="jana-01.jpg" alt="Jana" loading="lazy">
+        <div class="caption">Your playful side ♡</div>
+      </article>
+      <article class="photo-card">
+        <img src="jana-02.webp" alt="Jana" loading="lazy">
+        <div class="caption">My shining star ✨</div>
+      </article>
+      <article class="photo-card">
+        <img src="jana-03.jpg" alt="Jana" loading="lazy">
+        <div class="caption">A smile I adore</div>
+      </article>
+      <article class="photo-card">
+        <img src="jana-04.jpg" alt="Jana" loading="lazy">
+        <div class="caption">Simply unforgettable ♡</div>
+      </article>
+      <article class="photo-card">
+        <img src="jana-05.jpg" alt="Jana" loading="lazy">
+        <div class="caption">My favorite person</div>
+      </article>
+    </section>
+
+    <section class="note">
+      <div class="small">A little note for you</div>
+      <h2>To my Jana</h2>
+      <p>You make ordinary days feel magical. I hope you never forget how loved, appreciated, and wonderfully special you are. No matter how big the universe gets, there will always be a little corner of it that is yours.</p>
+      <p>Thank you for being you. Today, tomorrow, and in every chapter still waiting for us.</p>
+      <button id="surpriseBtn" type="button">Open your little surprise ♡</button>
+      <div class="hidden-message" id="surpriseMessage">
+        If I could choose one star to keep close, I would choose you every single time. Forever my princess, Jana. ♡
+      </div>
+    </section>
+  </main>
+  <footer>Made with <span>♥</span> just for Jana · Forever my princess</footer>
+</div>
+<script>
+document.getElementById('surpriseBtn').addEventListener('click',function(){
+  const message=document.getElementById('surpriseMessage');
+  const isOpen=message.style.display==='block';
+  message.style.display=isOpen?'none':'block';
+  this.textContent=isOpen?'Open your little surprise ♡':'A little love, just for you ♡';
+});
+for(let i=0;i<12;i++){
+  const el=document.createElement('div');
+  el.className='float';
+  el.textContent=i%2?'♡':'✧';
+  el.style.left=(Math.random()*100)+'%';
+  el.style.animationDelay=(Math.random()*8)+'s';
+  el.style.animationDuration=(7+Math.random()*5)+'s';
+  el.style.fontSize=(14+Math.random()*18)+'px';
+  document.body.appendChild(el);
+}
+</script>
+</body>
+</html>
